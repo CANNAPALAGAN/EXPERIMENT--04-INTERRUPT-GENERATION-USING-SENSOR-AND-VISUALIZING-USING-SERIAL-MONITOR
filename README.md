@@ -561,11 +561,10 @@ void assert_failed(uint8_t *file, uint32_t line)
 ```
 
 ## Output screen shots of serial port utility   :
- 4A:
  <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/add0d14e-7a83-4886-b445-fdd82c308391" />
 
-4B:
-<img width="1359" height="770" alt="image" src="https://github.com/user-attachments/assets/1943a203-8f4d-4c5a-9aac-f7614578b456" />
+<img width="1600" height="673" alt="image" src="https://github.com/user-attachments/assets/2e8aa1c6-8c37-4ac6-a1d3-5c33beffbeb6" />
+
 
  
  ## Circuit board :
